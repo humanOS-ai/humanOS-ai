@@ -1,6 +1,6 @@
 # humanOS
 
-Building **humanOS** — a life-optimization platform that helps people design, track, and optimize their daily routines through programs, biometrics, and real-time state visualization.
+Building **humanOS**, a life-optimization platform that helps people design, track, and optimize their daily routines through programs, biometrics, and real-time state visualization.
 
 ## What I'm building
 
@@ -37,3 +37,5 @@ Building **humanOS** — a life-optimization platform that helps people design, 
 
 [![Website](https://img.shields.io/badge/humanos.ai-000?style=flat-square&logo=safari&logoColor=white)](https://humanos.ai)
 [![Twitter](https://img.shields.io/badge/@humanos__ai-000?style=flat-square&logo=x&logoColor=white)](https://x.com/humanos__ai)
+[![Instagram](https://img.shields.io/badge/@humanos__ai-000?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/humanos_ai)
+[![TikTok](https://img.shields.io/badge/@humanos.ai-000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@humanos.ai)
